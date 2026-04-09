@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Imam Maulana Yosa 👋
 
-<!--
-**maulanayos/maulanayos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Meteorologist · Software Engineer · MBA Candidate** — Bandung, Indonesia 🇮🇩
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+- 🌦️ B.Sc. Meteorology, ITB — 2 peer-reviewed publications in atmospheric science
+- 🛰️ Building operational Limited-Area Modeling (LAM) forecasting systems for Indonesia
+- 🧑‍💻 Founder of [manbis.id](https://manbis.id) — business management SaaS for Indonesian SMEs
+- 📊 MBA candidate at ITB, focusing on tech-business strategy intersections
+
+## Currently working on
+- **manbis.id** — SaaS platform for Indonesian SMEs: inventory, orders, and a WhatsApp AI ordering bot (FastAPI + LangGraph) with human-handoff support
+- NWP verification & validation pipelines for operational LAM forecasting
+
+## Tech stack
+`Python` `Go` `JavaScript` `FastAPI` `LangGraph` `PocketBase`  
+`xarray` `NumPy` `Pandas` `WRF / GFS / ERA5` `PyTorch` `Docker` `Railway`
+
+## GitHub stats
+![GitHub Streak](https://streak-stats.demolab.com?user=mxmyos&theme=default)  
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mxmyos&layout=compact)
+
+## Connect
+[🌐 manbis.id](https://manbis.id) · [💼 LinkedIn](https://linkedin.com/in/imamyosa)
