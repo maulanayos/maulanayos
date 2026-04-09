@@ -13,13 +13,14 @@
 ## Currently working on
 - **manbis.id** — SaaS platform for Indonesian SMEs: inventory, orders, and a WhatsApp AI ordering bot (FastAPI + LangGraph) with human-handoff support
 - NWP verification & validation pipelines for operational LAM forecasting
+- mostly grinding on a private repository because they are company matters and personalized products 🤫
 
 ## Tech stack
 `Python` `Go` `JavaScript` `FastAPI` `LangGraph` `PocketBase`  
 `xarray` `NumPy` `Pandas` `WRF / GFS / ERA5` `PyTorch` `Docker` `Railway`
 
 ## GitHub stats
-![GitHub Streak](https://streak-stats.demolab.com?user=mxmyos&theme=default)  
+![GitHub Streak](https://streak-stats.demolab.com?user=maulanayos&theme=default)  
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mxmyos&layout=compact)
 
 ## Connect
