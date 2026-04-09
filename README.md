@@ -19,9 +19,6 @@
 `Python` `Go` `JavaScript` `FastAPI` `LangGraph` 
 `xarray` `NumPy` `Pandas` `WRF / GFS / ERA5` `PyTorch` `Docker`
 
-## GitHub stats
-![GitHub Streak](https://streak-stats.demolab.com?user=maulanayos&theme=default)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maulanayos&layout=compact)
 
 ## Connect
 [🌐 manbis.id](https://manbis.id) · [💼 LinkedIn](https://linkedin.com/in/imamyosa)
